@@ -268,14 +268,14 @@ select.form-control { cursor: pointer; -webkit-appearance: none; background-imag
       <label>Hourly rate</label>
       <div class="input-row">
         <span class="input-prefix">$</span>
-        <input type="number" id="hourly" value="31.50" min="0" step="0.25" placeholder="0.00">
+        <input type="number" id="hourly" value="0" min="0" step="0.25" placeholder="0.00">
         <span class="input-suffix">/ hr</span>
       </div>
     </div>
     <div class="input-card">
       <label>Hours per week</label>
       <div class="input-row">
-        <input type="number" id="hours" value="40" min="0" max="168" step="1" placeholder="40">
+        <input type="number" id="hours" value="0" min="0" max="168" step="1" placeholder="40">
         <span class="input-suffix">hrs</span>
       </div>
     </div>
@@ -476,15 +476,15 @@ select.form-control { cursor: pointer; -webkit-appearance: none; background-imag
 <script>
 // ===== SHARED DATA =====
 const CATEGORIES = [
-  { key: 'rent',      label: 'Rent',          color: '#4a9ff0', default: 1056.40, icon: '🏠', type: 'expense', fixed: true },
-  { key: 'gas',       label: 'Gas',            color: '#f0a500', default: 200,     icon: '⛽', type: 'expense' },
-  { key: 'groceries', label: 'Groceries',      color: '#3dd6a3', default: 300,     icon: '🛒', type: 'expense' },
-  { key: 'utilities', label: 'Utilities',      color: '#8888cc', default: 120,     icon: '💡', type: 'expense' },
-  { key: 'eating',    label: 'Eating out',     color: '#e06090', default: 200,     icon: '🍜', type: 'expense' },
-  { key: 'clothes',   label: 'Clothes',        color: '#9b6ff0', default: 150,     icon: '👗', type: 'expense' },
-  { key: 'misc',      label: 'Misc / buffer',  color: '#666680', default: 100,     icon: '📦', type: 'expense' },
-  { key: 'roth',      label: 'Roth IRA',       color: '#c8f04a', default: 500,     icon: '📈', type: 'savings' },
-  { key: 'savings',   label: 'HYSA savings',   color: '#5dd67a', default: 400,     icon: '🏦', type: 'savings' },
+  { key: 'rent',      label: 'Rent',          color: '#4a9ff0', default: 0, icon: '🏠', type: 'expense' },
+  { key: 'gas',       label: 'Gas',            color: '#f0a500', default: 0,     icon: '⛽', type: 'expense' },
+  { key: 'groceries', label: 'Groceries',      color: '#3dd6a3', default: 0,     icon: '🛒', type: 'expense' },
+  { key: 'utilities', label: 'Utilities',      color: '#8888cc', default: 0,     icon: '💡', type: 'expense' },
+  { key: 'eating',    label: 'Eating out',     color: '#e06090', default: 0,     icon: '🍜', type: 'expense' },
+  { key: 'clothes',   label: 'Clothes',        color: '#9b6ff0', default: 0,     icon: '👗', type: 'expense' },
+  { key: 'misc',      label: 'Misc / buffer',  color: '#666680', default: 0,     icon: '📦', type: 'expense' },
+  { key: 'roth',      label: 'Roth IRA',       color: '#c8f04a', default: 0,     icon: '📈', type: 'savings' },
+  { key: 'savings',   label: 'HYSA savings',   color: '#5dd67a', default: 0,     icon: '🏦', type: 'savings' },
 ];
 
 const MONTHS = ['June', 'July', 'August'];
